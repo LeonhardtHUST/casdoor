@@ -326,3 +326,7 @@ Casdoor is licensed under the [Apache License 2.0](https://github.com/casdoor/ca
 <sub>© 2026 <a href="https://casdoor.ai">Casdoor</a>. Licensed under <a href="https://github.com/casdoor/casdoor/blob/master/LICENSE">Apache License 2.0</a>.</sub>
 
 </div>
+
+## Licensing of this fork
+
+Original, copyrightable additions and changes owned by LeonhardtHUST are licensed under [LyPL-NA v1](LICENSE-LyPL.md); see [NOTICE-LyPL.md](NOTICE-LyPL.md) for the exact scope. Upstream and other contributors' material remains under the [original licence](LICENSE) and any applicable separate licences. Earlier valid grants remain effective.
